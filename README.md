@@ -7,9 +7,6 @@
 ### Desarrolladora Backend Java | Spring Boot | APIs RESTful
 ### Villarrica, Guairá - Paraguay
 
-### Desarrolladora Backend Java | Spring Boot | APIs RESTful
-### Villarrica, Guairá - Paraguay
-
 [![GitHub followers](https://img.shields.io/github/followers/LetAndino?style=social)](https://github.com/LetAndino)
 ![GitHub User's stars](https://img.shields.io/github/stars/LetAndino?style=social)
 
