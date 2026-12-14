@@ -1,4 +1,4 @@
-![Leticia Andino - Backend Java Developer](./assets/banner.jpg)
+![Leticia Andino - Backend Java Developer](./banner.jpg)
 
 <div align="center">
 
