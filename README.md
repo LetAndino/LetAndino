@@ -76,7 +76,7 @@
 
 ### 📌 Proyectos destacados
 
-> Estoy limpiando mis repos de facultad y dejando solo los que muestran trabajo real. Estos son los que recomiendo pinear:
+> Estoy limpiando mis repos de facultad y dejando solo los que muestran trabajo real.
 
 | Proyecto | Descripción | Stack |
 | --- | --- | --- |
@@ -84,7 +84,7 @@
 | **Template Web para Negocios Locales** | Plantillas web rápidas para negocios de Villarrica: catálogo con Google Sheets + WhatsApp + Google Maps | HTML, CSS, JS, Google Sheets |
 | **Formularios Alumno-Profesor-Materias** | Formulario para cargar datos en BD |  Java |
 
-*Si todavía no tenés el repo de la API, crealo esta semana, aunque sea con un CRUD bien hecho. Ese es el repo que te va a conseguir entrevistas, no los exámenes.*
+*----*
 
 ---
 
