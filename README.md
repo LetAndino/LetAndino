@@ -1,6 +1,11 @@
+![Leticia Andino - Backend Java Developer](./assets/banner.jpg)
+
 <div align="center">
 
 # Hola, soy Leticia Andino 👋
+
+### Desarrolladora Backend Java | Spring Boot | APIs RESTful
+### Villarrica, Guairá - Paraguay
 
 ### Desarrolladora Backend Java | Spring Boot | APIs RESTful
 ### Villarrica, Guairá - Paraguay
@@ -38,7 +43,6 @@
 ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-05122A?style=flat&logo=springboot&logoColor=6DB33F)&nbsp;
 ![Spring](https://img.shields.io/badge/-Spring-05122A?style=flat&logo=spring&logoColor=6DB33F)&nbsp;
 ![Maven](https://img.shields.io/badge/-Maven-05122A?style=flat&logo=apachemaven&logoColor=C71A36)&nbsp;
-![Gradle](https://img.shields.io/badge/-Gradle-05122A?style=flat&logo=gradle&logoColor=02303A)&nbsp;
 
 **Bases de Datos:**
 
