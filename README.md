@@ -26,7 +26,7 @@
 
 🌱 &nbsp;Actualmente estoy profundizando en arquitectura de microservicios, testing y buenas prácticas de diseño de APIs.
 
-📍 &nbsp;Villarrica, Paraguay - Trabajo remoto / híbrido
+📍 &nbsp;Villarrica, Paraguay - Trabajo  híbrido
 
 ---
 
@@ -81,7 +81,7 @@
 | --- | --- | --- |
 | **API REST - Gestión Empresarial** | API con CRUD, validaciones, paginación y manejo de errores | Java, Spring Boot, PostgreSQL |
 | **Template Web para Negocios Locales** | Plantillas web rápidas para negocios de Villarrica: catálogo con Google Sheets + WhatsApp + Google Maps | HTML, CSS, JS, Google Sheets |
-| **Formularios Alumno-Profesor-Materias** | Formulario para cargar datos en BD | Python / Java |
+| **Formularios Alumno-Profesor-Materias** | Formulario para cargar datos en BD |  Java |
 
 *Si todavía no tenés el repo de la API, crealo esta semana, aunque sea con un CRUD bien hecho. Ese es el repo que te va a conseguir entrevistas, no los exámenes.*
 
@@ -104,7 +104,7 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/leticia-andino"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:TU-EMAIL@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
+<a href="mailto:leticiarosalva@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
 <a href="https://github.com/LetAndino"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
 </p>
 
